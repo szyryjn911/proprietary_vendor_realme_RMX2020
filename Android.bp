@@ -21996,6 +21996,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/mtkfusionrild",
             ],
             shared_libs: [
+                "libshim_ril",
                 "libutils-v32",
                 "libmtkrillog",
                 "libmtkproperty",
